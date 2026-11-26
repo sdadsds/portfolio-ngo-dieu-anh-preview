@@ -1,0 +1,2282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VORTEX — Records Studio</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/brand-mark-black.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Syncopate:wght@700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app is-booting" data-view="home">
+    <!-- Film Curtain Reveal (adlens.pro editorial wipe) -->
+    <div id="intro-curtain" class="intro-curtain" aria-hidden="true">
+      <div class="intro-curtain-mark">
+        <img
+          src="./assets/brand-mark-white.svg"
+          alt=""
+          class="brand-mark"
+          width="109"
+          height="39"
+        />
+      </div>
+    </div>
+
+    <!-- Subtle 35mm Analog Film Grain Overlay -->
+    <div class="film-grain" aria-hidden="true"></div>
+    <!-- =========================================================
+         PRIMARY VIEW: HOME (Figma Node 126:1013)
+         ========================================================= -->
+    <section
+      id="view-home"
+      class="view view-home is-active"
+      aria-label="Home"
+      data-node-id="126:1013"
+    >
+      <!-- TOP 100SVH HERO FOLD (Figma Node 126:1013) -->
+      <div class="home-hero">
+        <div class="home-bg" aria-hidden="true" data-node-id="126:1638">
+          <img
+            src="./assets/slide-bg.png"
+            alt=""
+            class="home-bg-img"
+            width="1920"
+            height="1080"
+            decoding="async"
+          />
+        </div>
+
+        <header class="site-header" data-node-id="126:1637-header">
+          <a
+            href="#home"
+            class="brand-link"
+            aria-label="Vortex Home"
+            data-nav="home"
+            data-node-id="126:1645"
+          >
+            <img
+              src="./assets/brand-mark-black.svg"
+              alt="Vortex"
+              class="brand-mark"
+              width="109"
+              height="39"
+            />
+          </a>
+
+          <button
+            type="button"
+            class="hamburger-btn"
+            aria-label="Open navigation menu"
+            aria-controls="nav-menu-overlay"
+            aria-expanded="false"
+            data-menu-open
+            data-node-id="126:1641"
+          >
+            <span class="hamburger-bar" data-node-id="126:1642"></span>
+            <span class="hamburger-bar" data-node-id="126:1643"></span>
+            <span class="hamburger-bar" data-node-id="126:1644"></span>
+          </button>
+        </header>
+
+        <main class="home-main">
+          <div class="home-bottom">
+            <div class="meta-strip">
+              <div class="meta-copyright" data-node-id="126:1646">
+                <p>all rights</p>
+                <p>reserved</p>
+                <p>2024</p>
+              </div>
+
+              <div class="meta-columns">
+                <div class="meta-col meta-col--inquiries">
+                  <p class="meta-label" data-node-id="126:1647">Business inquiries</p>
+                  <a
+                    href="mailto:vortex@records.studio"
+                    class="meta-value"
+                    data-node-id="126:1648"
+                  >vortex@records.studio</a>
+                </div>
+
+                <div class="meta-col meta-col--socials">
+                  <p class="meta-label" data-node-id="126:1649">socials</p>
+                  <a
+                    href="https://instagram.com/vortexrecords"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="meta-value"
+                    data-node-id="126:1650"
+                  >vortexrecords</a>
+                </div>
+
+                <div class="meta-col meta-col--contact">
+                  <p class="meta-label" data-node-id="126:1651">Contact</p>
+                  <a
+                    href="tel:+4543760908"
+                    class="meta-value"
+                    data-node-id="126:1652"
+                  >(+45) 43 76 09 08</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="home-wordmark" data-node-id="126:1639">
+              <img
+                src="./assets/logo-vortex.svg"
+                alt="VORTEX"
+                class="logo-vortex"
+                width="1802"
+                height="199.37"
+              />
+            </div>
+          </div>
+        </main>
+        <div class="home-hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <!-- Sticky Floating Girder-Inspired Nav Bar when scrolled below hero -->
+      <div class="floating-nav-dock" aria-label="Floating quick navigation">
+        <span class="floating-clock-pill" id="floating-clock-pill">CPH // ON 04:00:00</span>
+        <div class="floating-pill-group">
+          <a href="#newsletter" class="floating-cta-pill" data-nav="newsletter">
+            <span class="pill-pulse" aria-hidden="true"></span>
+            <span>start session</span>
+          </a>
+          <button
+            type="button"
+            class="floating-menu-pill"
+            aria-label="Open navigation menu"
+            aria-controls="nav-menu-overlay"
+            data-menu-open
+          >
+            <span>+ menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- SCROLL TICKER BAND -->
+      <div class="home-ticker" aria-hidden="true">
+        <div class="home-ticker-track">
+          <span>UNDERGROUND SOUND MOVEMENT</span>
+          <span class="ticker-dot"></span>
+          <span>COPENHAGEN STUDIO +45</span>
+          <span class="ticker-dot ticker-dot--amber"></span>
+          <span>2&quot; ANALOGUE TAPE</span>
+          <span class="ticker-dot"></span>
+          <span>DIRECT-TO-ACETATE DUBPLATES</span>
+          <span class="ticker-dot ticker-dot--amber"></span>
+          <span>RAW BUNKER SESSIONS</span>
+          <span class="ticker-dot"></span>
+          <span>UNDERGROUND SOUND MOVEMENT</span>
+          <span class="ticker-dot"></span>
+          <span>COPENHAGEN STUDIO +45</span>
+          <span class="ticker-dot ticker-dot--amber"></span>
+          <span>2&quot; ANALOGUE TAPE</span>
+          <span class="ticker-dot"></span>
+          <span>DIRECT-TO-ACETATE DUBPLATES</span>
+          <span class="ticker-dot ticker-dot--amber"></span>
+        </div>
+      </div>
+
+      <!-- BAND 1: MANIFESTO + OVERFLOWING BLEED COLLAGE -->
+      <section class="home-manifesto" aria-label="Sound Movement Manifesto">
+        <div class="bg-texture-layer bg-texture--crinkle" aria-hidden="true"></div>
+        <div class="manifesto-head-block">
+          <div class="page-kicker-row">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="page-kicker">SIGNAL ARCHITECTURE // ROOM A &amp; LATHE</span>
+            <span class="page-kicker">EST. COPENHAGEN 2024</span>
+          </div>
+          <h2 class="mega-display mega-display--bleed" data-split-reveal>
+            we record<br />the night
+          </h2>
+        </div>
+
+        <div class="manifesto-overflow-stage">
+          <figure class="overlap-portrait" data-clip-reveal>
+            <img
+              src="./assets/media/artist-guitar.jpg"
+              alt="Monochrome baritone guitarist tracked live on analog tape"
+              class="overlap-portrait-img"
+              data-parallax="-0.16"
+            />
+            <figcaption class="portrait-caption">
+              <span>ROOM A // LIVE TAPE CAPTURE</span>
+              <span>S&Oslash;REN FROST</span>
+            </figcaption>
+          </figure>
+
+          <div class="manifesto-copy-panel">
+            <div class="manifesto-box-bar">
+              <span>SIGNAL ARCHITECTURE // EDITION 01</span>
+              <span>COPENHAGEN +45</span>
+            </div>
+
+            <p class="manifesto-bold-lead" data-split-reveal>
+              NO QUANTIZATION. NO ALGORITHMIC GLOSS. JUST SUB-BASS PRESSURE,
+              RIBBON MICS IN CONCRETE ROOMS &amp; DIRECT-TO-ACETATE CUTS.
+            </p>
+            <p class="manifesto-body" data-split-reveal>
+              Born inside Refshale&oslash;en&apos;s concrete chambers, Vortex operates as
+              both an analogue recording studio and an independent label for techno,
+              industrial, coldwave, and raw post-punk hardware acts.
+            </p>
+
+            <div class="manifesto-spec-row">
+              <div>
+                <span>CONSOLE</span>
+                <strong>STUDER 169 / 2&quot; REEL</strong>
+              </div>
+              <div>
+                <span>CUTTING</span>
+                <strong>DIRECT ACETATE LATHE</strong>
+              </div>
+              <div>
+                <span>RIGHTS</span>
+                <strong>100% ARTIST MASTERS</strong>
+              </div>
+            </div>
+
+            <div class="home-band-actions">
+              <a href="#about-1" class="action-btn action-btn--light" data-nav="about-1" data-rollover>
+                read full manifesto
+              </a>
+              <a href="#recordings" class="action-btn action-btn--crimson" data-nav="recordings" data-rollover>
+                browse catalogue
+              </a>
+            </div>
+          </div>
+
+          <figure class="bleed-frame bleed-frame--full" data-clip-reveal>
+            <img
+              src="./assets/media/live-crowd-surf.webp"
+              alt="Crowdsurfer above subterranean club crowd beneath raw monochrome stage lighting"
+              class="bleed-img"
+              data-parallax="0.18"
+            />
+            <figcaption class="bleed-caption">
+              <span>LIVE EVENT // BUNKER FLOOR SESSION &mdash; NOV 22</span>
+              <span>ARCHIVE FRAME 01</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- BAND 1.25: GIRDER-INSPIRED 2-COLUMN BENTO & HORIZON ARC -->
+      <section class="home-girder-band" aria-label="Direct Studio Workflow and Telemetry">
+        <div class="bg-texture-layer bg-texture--shrink-a" aria-hidden="true"></div>
+        <div class="girder-bento-grid">
+          <div class="girder-cell">
+            <div class="girder-chat-stack">
+              <div class="girder-msg girder-msg--muted">
+                Can Room A cut a 140 BPM acetate dubplate before Friday&apos;s bunker night?
+              </div>
+              <div class="girder-msg girder-msg--crimson">
+                Lathe warmed &amp; console patched to 2&quot; Studer reel. Direct acetate test cut ready at 04:00 AM.
+              </div>
+            </div>
+            <h3 class="girder-title" data-split-reveal>ONE ROOM, NO GATEKEEPERS</h3>
+            <p class="girder-copy">
+              Engineers work directly on your mix with zero middle-layer producers or algorithmic compression presets.
+            </p>
+          </div>
+
+          <div class="girder-cell girder-cell--right">
+            <div class="girder-terminal-box">
+              <div class="gt-bar">
+                <span></span><span></span><span></span>
+                <small>SESSION LOG // ROOM A</small>
+              </div>
+              <div class="gt-rows">
+                <div class="gt-row"><span>03:48:11</span><span>tape calibration 250 nwb/m</span><span>ok</span></div>
+                <div class="gt-row"><span>03:54:02</span><span>coles 4038 + bass vi path</span><span>locked</span></div>
+                <div class="gt-row is-hot"><span>04:00:15</span><span>acetate lathe 45 rpm cut</span><span>hot</span></div>
+                <div class="gt-row"><span>04:09:44</span><span>vtx-002 lacquer stamped</span><span>archived</span></div>
+              </div>
+            </div>
+            <h3 class="girder-title" data-split-reveal>TAPE LOGS YOU CAN HEAR</h3>
+            <p class="girder-copy">
+              Every direct-to-acetate master preserves calibration notes, console gain staging, and unclipped transient weight.
+            </p>
+          </div>
+        </div>
+        <div class="girder-horizon-glow" aria-hidden="true"></div>
+      </section>
+
+      <!-- BAND 1.5: PINNED SCRUBBED STICKY MANIFESTO (Iris Mercer Sticky Titles Sequence) -->
+      <section class="home-sticky-manifesto" id="home-sticky-manifesto" aria-label="Scroll-scrubbed manifesto sequence">
+        <div class="sticky-stage">
+          <div class="sticky-hud">
+            <span class="live-dot live-dot--amber" aria-hidden="true"></span>
+            <span>MOVEMENT FREQUENCY // SCROLL TO SCRUB</span>
+            <span id="sticky-index">01 / 03</span>
+          </div>
+
+          <div class="sticky-titles-wrap">
+            <img
+              src="./assets/brand-mark-white.svg"
+              alt=""
+              aria-hidden="true"
+              class="sticky-swirl-watermark"
+              id="sticky-swirl-watermark"
+            />
+            <h2 class="sticky-title is-active" data-sticky-step="0">
+              SOUND MUST MOVE AIR<br />BEFORE IT MOVES METRICS.
+            </h2>
+            <h2 class="sticky-title" data-sticky-step="1">
+              TRACKED ON 2-INCH REEL<br />INSIDE UNTREATED CONCRETE.
+            </h2>
+            <h2 class="sticky-title" data-sticky-step="2">
+              ARTIST-OWNED MASTERS.<br />ZERO GATEKEEPERS.
+            </h2>
+          </div>
+
+          <div class="sticky-progress-rail" aria-hidden="true">
+            <span class="sticky-progress-fill" id="sticky-progress-fill"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 1.8: AVERILL-INSPIRED ARCHITECTURAL THESIS + CONCRETE DUO -->
+      <section class="home-averill-band" aria-label="Concrete Architecture and Thesis">
+        <div class="averill-thesis-row">
+          <div class="averill-kicker-col">
+            <span class="live-dot live-dot--amber" aria-hidden="true"></span>
+            <span>ARCHITECTURAL ACOUSTICS // REFSHALE&Oslash;EN</span>
+          </div>
+          <p class="averill-statement" data-word-scrub>
+            We record first takes into untreated concrete corridors, then cut direct to wax for underground artists who keep their masters.
+          </p>
+        </div>
+
+        <div class="averill-duo-grid">
+          <a href="#artists" class="averill-card" data-nav="artists" data-clip-reveal>
+            <img
+              src="./assets/gallery/photo-bunker-pipes.jpg"
+              alt="Underground concrete boiler pipes chamber"
+              class="averill-img"
+              data-parallax="0.15"
+            />
+            <div class="averill-card-foot">
+              <div>
+                <strong>SUBTERRANEAN BOILER CHAMBER</strong>
+                <span>CONCRETE RESONANCE &bull; NATURAL DECAY</span>
+              </div>
+              <span class="averill-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+          </a>
+
+          <a href="#recordings" class="averill-card" data-nav="recordings" data-clip-reveal>
+            <img
+              src="./assets/gallery/photo-stairwell.jpg"
+              alt="Untreated concrete stairwell reverb shaft"
+              class="averill-img"
+              data-parallax="-0.15"
+            />
+            <div class="averill-card-foot">
+              <div>
+                <strong>VERTICAL CONCRETE STAIRWELL</strong>
+                <span>RIBBON MIC REVERB SHAFT &bull; ROOM B</span>
+              </div>
+              <span class="averill-arrow" aria-hidden="true">&nearr;</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="averill-roster-marquee" aria-hidden="true">
+          <div class="averill-marquee-track">
+            <span class="averill-pill">S&Oslash;REN FROST</span>
+            <span class="averill-pill">MIRA VANCE</span>
+            <span class="averill-pill">KINETIK RIOT</span>
+            <span class="averill-pill">TOMASZ KROL</span>
+            <span class="averill-pill">LUKAS VEGA</span>
+            <span class="averill-pill">STATIC YOUTH</span>
+            <span class="averill-pill">VTX-001 &mdash; 006</span>
+            <span class="averill-pill">ACETATE CUTS</span>
+            <span class="averill-pill">S&Oslash;REN FROST</span>
+            <span class="averill-pill">MIRA VANCE</span>
+            <span class="averill-pill">KINETIK RIOT</span>
+            <span class="averill-pill">TOMASZ KROL</span>
+            <span class="averill-pill">LUKAS VEGA</span>
+            <span class="averill-pill">STATIC YOUTH</span>
+            <span class="averill-pill">VTX-001 &mdash; 006</span>
+            <span class="averill-pill">ACETATE CUTS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 2: DARK INVERTED COLLISION WALL + OVERLAPPING SESSIONS -->
+      <section class="home-collision" aria-label="Analogue Sessions">
+        <div class="bg-texture-layer bg-texture--shrink-b" aria-hidden="true"></div>
+        <div class="collision-type-layer">
+          <span class="collision-ghost" aria-hidden="true" data-scrub-x="-140">PRESSURE</span>
+          <h2 class="mega-display mega-display--white" data-split-reveal>
+            raw tape.<br />zero polish.
+          </h2>
+        </div>
+
+        <div class="collision-frames">
+          <figure class="col-shot col-shot--left" data-clip-reveal data-parallax-box="-0.08">
+            <img
+              src="./assets/media/rec-club.jpg"
+              alt="Underground warehouse DJ booth at Kodbyen Bunker"
+              class="col-shot-img"
+              data-parallax="0.18"
+            />
+            <figcaption>VTX-003 // K&Oslash;DBYEN BUNKER 04:00AM</figcaption>
+          </figure>
+
+          <figure class="col-shot col-shot--center" data-clip-reveal data-parallax-box="0.1">
+            <img
+              src="./assets/media/rec-dj.jpg"
+              alt="Analog turntable cueing acetate dubplate"
+              class="col-shot-img"
+              data-parallax="-0.2"
+            />
+            <figcaption>VTX-002 // ACETATE DUBPLATE LATHE</figcaption>
+          </figure>
+
+          <figure class="col-shot col-shot--right" data-clip-reveal data-parallax-box="-0.08">
+            <img
+              src="./assets/media/merch-zine.jpg"
+              alt="Crowded monochrome punk stage performance"
+              class="col-shot-img"
+              data-parallax="0.22"
+            />
+            <figcaption>LIVE BLEED // UNCUT ROOM CAPTURE</figcaption>
+          </figure>
+        </div>
+
+        <div class="collision-bottom-strip">
+          <p class="collision-statement" data-split-reveal>
+            FOUR ACTIVE PRESSINGS &bull; HAND-NUMBERED 180G VINYL &bull; TWO-TRACK REEL SESSIONS
+          </p>
+          <a href="#recordings" class="action-btn action-btn--light" data-nav="recordings" data-rollover>
+            enter recordings monitor
+          </a>
+        </div>
+      </section>
+
+      <!-- BAND 3: EDGE-TO-EDGE FULL BLEED TRIPTYCH (LIVE EVENTS & UPCOMING SHOWS) -->
+      <section class="home-triptych" aria-label="Live Events and Upcoming Shows">
+        <div class="bg-texture-layer bg-texture--corner" aria-hidden="true"></div>
+        <div class="triptych-banner-type">
+          <span class="live-dot live-dot--amber" aria-hidden="true"></span>
+          <h2 class="mega-display" data-split-reveal>live events</h2>
+        </div>
+
+        <div class="triptych-grid">
+          <article class="triptych-panel" data-clip-reveal>
+            <img
+              src="./assets/media/live-duo-purple.jpg"
+              alt="Hardware synth and vocal duo performing live under club lights"
+              class="triptych-img"
+              data-parallax="0.2"
+            />
+            <div class="triptych-overlay">
+              <span class="triptych-num">NOV 22 // NEXT LIVE SHOW</span>
+              <h3>KINETIK &amp; MIRA PA</h3>
+              <p>REFSHALE&Oslash;EN BUNKER &bull; COPENHAGEN</p>
+            </div>
+          </article>
+
+          <article class="triptych-panel" data-clip-reveal>
+            <img
+              src="./assets/media/live-punk-mic.jpg"
+              alt="Monochrome underground post-punk vocalist and crowd at club floor"
+              class="triptych-img"
+              data-parallax="-0.18"
+            />
+            <div class="triptych-overlay">
+              <span class="triptych-num">NOV 30 // LIVE GIG</span>
+              <h3>STATIC YOUTH LIVE</h3>
+              <p>LOPPEN CHRISTIANIA &bull; ONE-TAKE FLOOR PA</p>
+            </div>
+          </article>
+
+          <article class="triptych-panel" data-clip-reveal>
+            <img
+              src="./assets/media/live-pit-fisheye.jpg"
+              alt="Fisheye monochrome crowd gathered closely around live guitarist"
+              class="triptych-img"
+              data-parallax="0.22"
+            />
+            <div class="triptych-overlay">
+              <span class="triptych-num">DEC 06 // TOURING UNIT</span>
+              <h3>VORTEX ALL-NIGHTER</h3>
+              <p>TRESOR GLOBUS &bull; BERLIN</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="triptych-cta-bar">
+          <p class="triptych-quote" data-split-reveal>
+            &ldquo;EVERY SESSION PRESERVES ROOM BLEED, IRON, AND HUMAN TENSION.&rdquo;
+          </p>
+          <a href="#artists" class="action-btn action-btn--light" data-nav="artists" data-rollover>
+            view roster &amp; shows
+          </a>
+        </div>
+      </section>
+
+      <!-- BAND 3.5: STUDIO ARCHITECTURE & CONCRETE ROOMS -->
+      <section class="home-spaces" aria-label="Studio Architecture and Hardware Rooms">
+        <div class="bg-texture-layer bg-texture--bubble" aria-hidden="true"></div>
+        <div class="spaces-head">
+          <div class="page-kicker-row">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="page-kicker">FACILITY ARCHITECTURE &amp; ROOMS</span>
+            <span class="page-kicker">COPENHAGEN CONCRETE COMPLEX</span>
+          </div>
+          <h2 class="mega-display mega-display--mid" data-split-reveal>
+            inside the<br />concrete facility
+          </h2>
+        </div>
+
+        <div class="spaces-mosaic">
+          <figure class="space-tile space-tile--wide" data-clip-reveal>
+            <img src="./assets/gallery/artboard-59.jpg" alt="Vortex Analog Mixing Console Room" class="space-img" data-parallax="-0.14" />
+            <figcaption>01 // CONTROL ROOM &mdash; 2&quot; TAPE CONSOLE</figcaption>
+          </figure>
+
+          <figure class="space-tile" data-clip-reveal>
+            <img src="./assets/gallery/artboard-56.jpg" alt="Vortex Studio Check-In Reception" class="space-img" data-parallax="0.16" />
+            <figcaption>02 // CHECK-IN RECEPTION</figcaption>
+          </figure>
+
+          <figure class="space-tile" data-clip-reveal>
+            <img src="./assets/gallery/artboard-57.jpg" alt="Vortex Listening and Meeting Suite" class="space-img" data-parallax="0.15" />
+            <figcaption>03 // LISTENING SUITE</figcaption>
+          </figure>
+
+          <figure class="space-tile" data-clip-reveal>
+            <img src="./assets/gallery/artboard-58.jpg" alt="Vortex Producer Mastering Desk" class="space-img" data-parallax="-0.14" />
+            <figcaption>04 // MASTERING DESK</figcaption>
+          </figure>
+
+          <figure class="space-tile" data-clip-reveal>
+            <img src="./assets/gallery/artboard-62.jpg" alt="Vortex Analog Recording Booth Detail" class="space-img" data-parallax="-0.12" />
+            <figcaption>05 // TRACKING BOOTH</figcaption>
+          </figure>
+
+          <figure class="space-tile space-tile--wide" data-clip-reveal>
+            <img src="./assets/gallery/artboard-63.jpg" alt="Vortex Night Mixdown Control Wing" class="space-img" data-parallax="-0.15" />
+            <figcaption>06 // NIGHT MIXDOWN WING</figcaption>
+          </figure>
+
+          <figure class="space-tile space-tile--wide" data-clip-reveal>
+            <img src="./assets/gallery/photo-stage-dark.jpg" alt="Backlit industrial main stage horn rig" class="space-img" data-parallax="-0.16" />
+            <figcaption>07 // 4-POINT HORN RIG TESTING HALL</figcaption>
+          </figure>
+
+          <figure class="space-tile space-tile--wide" data-clip-reveal>
+            <img src="./assets/gallery/artboard-69.jpg" alt="Vortex Wheatpaste Outdoor Street Poster" class="space-img" data-parallax="-0.14" />
+            <figcaption>08 // WHEATPASTE STREET CAMPAIGN</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- BORDERLESS FULL-SCREEN VISUAL INTERLUDE -->
+      <section class="home-fullbleed-screen" aria-label="Bunker Live Visual Interlude">
+        <img
+          src="./assets/gallery/photo-club-crowd.jpg"
+          alt="Raw underground warehouse bunker crowd and sound system"
+          class="fullbleed-screen-img"
+          data-parallax="0.18"
+        />
+        <div class="fullbleed-screen-overlay">
+          <div>
+            <span class="fullbleed-tag">UPCOMING LIVE EVENT // WINTER ALL-NIGHTER DEC 14</span>
+            <h2 class="mega-display mega-display--mid" data-split-reveal>
+              built for dark rooms
+            </h2>
+          </div>
+          <a href="#artists" class="action-btn action-btn--light" data-nav="artists" data-rollover>
+            live events &amp; upcoming shows
+          </a>
+        </div>
+      </section>
+
+      <!-- BAND 4: PHYSICAL OBJECTS + STICKY WATERMARK (Mercer Selects pattern) -->
+      <section class="home-objects" aria-label="Physical Editions">
+        <div class="bg-texture-layer bg-texture--ring" aria-hidden="true"></div>
+        <div class="objects-sticky-bg">
+          <div class="objects-bg-word" aria-hidden="true" data-scrub-x="90">VORTEX</div>
+        </div>
+
+        <div class="objects-layout">
+          <div class="objects-copy">
+            <span class="dossier-code">PHYSICAL ARCHIVE // PRESSINGS &amp; PRINT</span>
+            <h2 class="mega-display mega-display--mid" data-split-reveal>
+              objects<br />of noise
+            </h2>
+            <p class="manifesto-bold-lead" data-split-reveal>
+              SILKSCREENED A1 POSTERS, RISOGRAPH BUNKER ZINES, 480GSM HEAVY FLEECE,
+              AND STAMPED WHITE-LABEL TEST PRESSINGS.
+            </p>
+            <a href="#merchandise" class="action-btn action-btn--crimson" data-nav="merchandise" data-rollover>
+              reserve editions
+            </a>
+          </div>
+
+          <div class="objects-stack">
+            <figure class="obj-card obj-card--tall" data-clip-reveal data-parallax-box="-0.06">
+              <img
+                src="./assets/media/rec-vinyl.jpg"
+                alt="180g black vinyl pressing close-up"
+                class="obj-img"
+                data-parallax="0.16"
+              />
+              <figcaption>VTX-001 // WHITE LABEL 30 COPIES</figcaption>
+            </figure>
+
+            <figure class="obj-card obj-card--wide" data-clip-reveal data-parallax-box="0.08">
+              <img
+                src="./assets/media/merch-poster.jpg"
+                alt="Vortex Underground Movement screenprint banner"
+                class="obj-img"
+                data-parallax="-0.14"
+              />
+              <figcaption>ED-01 // 300GSM SCREENPRINT</figcaption>
+            </figure>
+
+            <figure class="obj-card obj-card--offset" data-clip-reveal data-parallax-box="-0.05">
+              <img
+                src="./assets/media/steel-steed.jpg"
+                alt="Articulated welded steel rearing horse sculpture on dark studio background"
+                class="obj-img"
+                data-parallax="0.14"
+              />
+              <figcaption>SCULPTURE // IRON STEED MONOLITH</figcaption>
+            </figure>
+
+            <figure class="obj-card obj-card--offset" data-clip-reveal data-parallax-box="0.06">
+              <img
+                src="./assets/media/merch-tower.jpg"
+                alt="Transmission tower fog lookbook print"
+                class="obj-img"
+                data-parallax="-0.12"
+              />
+              <figcaption>ED-03 // 480GSM HEAVY FLEECE</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAND 4.5: COLLABORATOR VOICES QUOTE SWITCHER (Iris Mercer Review Switcher pattern) -->
+      <section class="home-voices" aria-label="Studio Collaborator Quotes">
+        <div class="voices-quote-mark" aria-hidden="true">&ldquo;</div>
+
+        <div class="voices-stage" aria-live="polite">
+          <blockquote id="voices-quote" class="voices-quote">
+            THE SESSION FELT LIKE AN ARGUMENT WITH CONCRETE — AND THE TAPE CAME BACK HITTING CHEST-FIRST.
+          </blockquote>
+          <p id="voices-author" class="voices-author">&mdash; S&Oslash;REN FROST, VTX-004</p>
+        </div>
+
+        <div class="voices-thumbs" role="tablist" aria-label="Select studio collaborator quote">
+          <button
+            type="button"
+            class="voice-thumb is-active"
+            data-voice-idx="0"
+            role="tab"
+            aria-selected="true"
+          >
+            <img src="./assets/media/artist-guitar.jpg" alt="Soren Frost" />
+          </button>
+          <button
+            type="button"
+            class="voice-thumb"
+            data-voice-idx="1"
+            role="tab"
+            aria-selected="false"
+          >
+            <img src="./assets/media/artist-vocal.jpg" alt="Mira Vance" />
+          </button>
+          <button
+            type="button"
+            class="voice-thumb"
+            data-voice-idx="2"
+            role="tab"
+            aria-selected="false"
+          >
+            <img src="./assets/media/artist-drums.jpg" alt="Tomasz Krol" />
+          </button>
+        </div>
+      </section>
+
+      <!-- BAND 5: MONUMENTAL STUDIO FOOTER LOCKUP -->
+      <footer class="home-footer" aria-label="Vortex Studio Directory">
+        <div class="bg-texture-layer bg-texture--crinkle" aria-hidden="true"></div>
+        <div class="home-footer-top">
+          <div class="home-footer-lockup">
+            <img
+              src="./assets/logo-underground-white.svg"
+              alt="VORTEX — Underground Sound Movement"
+              class="home-footer-svg"
+              width="590"
+              height="92"
+            />
+            <p class="home-footer-tagline">
+              REFSHALEVEJ 163A, 1432 K&Oslash;BENHAVN K &mdash; DENMARK<br />
+              INDEPENDENT RECORD LABEL, ANALOGUE LATHE &amp; REHEARSAL BUNKER
+            </p>
+          </div>
+
+          <nav class="home-footer-nav" aria-label="Footer navigation">
+            <a href="#recordings" data-nav="recordings" data-rollover>01 / recordings</a>
+            <a href="#artists" data-nav="artists" data-rollover>02 / artists</a>
+            <a href="#merchandise" data-nav="merchandise" data-rollover>03 / merchandise</a>
+            <a href="#newsletter" data-nav="newsletter" data-rollover>04 / newsletter</a>
+            <a href="#about-1" data-nav="about-1" data-rollover>05 / about us</a>
+          </nav>
+        </div>
+
+        <div class="home-footer-bottom">
+          <span>&copy; 2024 VORTEX RECORDS STUDIO &mdash; ALL RIGHTS RESERVED &bull; <strong id="footer-clock-cph">COPENHAGEN, DK 04:00:00</strong></span>
+          <div class="home-footer-actions">
+            <a href="#newsletter" class="footer-signal-link" data-nav="newsletter">
+              subscribe to dispatches &rarr;
+            </a>
+            <button type="button" class="footer-top-btn" id="scroll-top-btn">
+              back to top &uarr;
+            </button>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <!-- =========================================================
+         ABOUT US SEQUENCE (Figma Nodes 126:1675, 143:3414, 230:238)
+         ========================================================= -->
+    <section
+      id="view-about"
+      class="view view-about"
+      aria-label="About Us"
+      hidden
+    >
+      <div class="about-bg" aria-hidden="true" data-node-id="126:2201">
+        <img
+          src="./assets/about-bg.png"
+          alt=""
+          class="about-bg-img"
+          width="1921"
+          height="1080"
+          decoding="async"
+        />
+      </div>
+
+      <header class="site-header">
+        <a
+          href="#home"
+          class="brand-link"
+          aria-label="Vortex Home"
+          data-nav="home"
+        >
+          <img
+            src="./assets/brand-mark-white.svg"
+            alt="Vortex"
+            class="brand-mark"
+            width="109"
+            height="39"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-controls="nav-menu-overlay"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </header>
+
+      <main class="about-main">
+        <!-- Slide 1 (126:1675) -->
+        <article class="about-slide is-active" data-slide="1" data-node-id="126:1675">
+          <div class="about-copy">
+            <h1 class="about-heading" data-node-id="126:2191">who are we?</h1>
+            <h2 class="about-subheading" data-node-id="126:2192">1. the underground signal</h2>
+            <div class="about-body" data-node-id="126:2194">
+              <p>Vortex — Underground Sound Movement.</p>
+              <p>
+                Born inside a concrete basement in Copenhagen, Vortex is an
+                independent recording studio and record label built for raw
+                electronic pressure, nocturnal post-punk, and uncompromised hardware
+                sessions. We capture artists before algorithms smooth their edges.
+              </p>
+            </div>
+          </div>
+
+          <nav class="about-pager about-pager--end" aria-label="About slides">
+            <button type="button" class="pager-btn pager-btn--next" data-slide-to="2">
+              <span class="pager-label" data-node-id="126:2198">next</span>
+              <span class="play-triangle play-triangle--right" aria-hidden="true" data-node-id="143:2615"></span>
+            </button>
+          </nav>
+        </article>
+
+        <!-- Slide 2 (143:3414) -->
+        <article class="about-slide" data-slide="2" data-node-id="143:3414" hidden>
+          <div class="about-copy">
+            <h1 class="about-heading" data-node-id="143:3424">we don&apos;t just make noise</h1>
+            <h2 class="about-subheading" data-node-id="143:3425">2. analogue weight &amp; room tone</h2>
+            <div class="about-body" data-node-id="143:3426">
+              <p>We do not polish the life out of sound.</p>
+              <p>
+                Every session runs through discrete preamps, 2-inch magnetic tape,
+                spring reverbs, and direct-to-acetate cutting lathes. Whether
+                tracking acoustic percussion or sub-bass modular rigs, our rooms
+                preserve distortion, air, and human tension.
+              </p>
+            </div>
+          </div>
+
+          <nav class="about-pager about-pager--both" aria-label="About slides">
+            <button type="button" class="pager-btn pager-btn--prev" data-slide-to="1">
+              <span class="play-triangle play-triangle--left" aria-hidden="true" data-node-id="143:3924"></span>
+              <span class="pager-label" data-node-id="143:3923">prev</span>
+            </button>
+
+            <button type="button" class="pager-btn pager-btn--next" data-slide-to="3">
+              <span class="pager-label" data-node-id="143:3904">next</span>
+              <span class="play-triangle play-triangle--right" aria-hidden="true" data-node-id="143:3905"></span>
+            </button>
+          </nav>
+        </article>
+
+        <!-- Slide 3 (230:238) -->
+        <article class="about-slide" data-slide="3" data-node-id="230:238" hidden>
+          <div class="about-copy">
+            <h1 class="about-heading">we are pioneers</h1>
+            <h2 class="about-subheading" data-node-id="230:249">3. no gatekeepers. pure movement.</h2>
+            <div class="about-body" data-node-id="230:250">
+              <p>Artist-owned masters &amp; nocturnal architecture.</p>
+              <p>
+                From 180g limited vinyl pressings and risograph photo zines to
+                late-night warehouse sound systems across Copenhagen, Berlin, and
+                Milan — Vortex exists to fund fearless releases and keep underground
+                scenes self-sustaining.
+              </p>
+            </div>
+          </div>
+
+          <nav class="about-pager about-pager--both" aria-label="About slides">
+            <button type="button" class="pager-btn pager-btn--prev" data-slide-to="2">
+              <span class="play-triangle play-triangle--left" aria-hidden="true" data-node-id="230:256"></span>
+              <span class="pager-label" data-node-id="230:257">prev</span>
+            </button>
+
+            <a href="#recordings" class="pager-btn pager-btn--next" data-nav="recordings">
+              <span class="pager-label">recordings</span>
+              <span class="play-triangle play-triangle--right" aria-hidden="true"></span>
+            </a>
+          </nav>
+        </article>
+      </main>
+
+      <!-- BRAND GUIDELINES PLATES ARCHIVE -->
+      <section class="about-archive-plates" aria-label="Brand Guidelines System Plates">
+        <div class="plates-head">
+          <div>
+            <div class="page-kicker-row">
+              <span class="live-dot live-dot--amber" aria-hidden="true"></span>
+              <span class="page-kicker">IDENTITY MANUAL // SEM I DESIGN ARCHIVE</span>
+              <span class="page-kicker">CLICK ANY PLATE TO INSPECT</span>
+            </div>
+            <h2 class="plates-title">brand identity &amp; print plates</h2>
+          </div>
+          <img
+            src="./assets/gallery/mark-clearspace.png"
+            alt="Vortex clearspace construction mark"
+            class="plates-clearspace-mark"
+          />
+        </div>
+
+        <div class="plates-grid" id="brand-plates-grid">
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-01.jpg" data-plate-title="01 // BRAND GUIDELINES COVER">
+            <img src="./assets/gallery/artboard-01.jpg" alt="Vortex Brand Guidelines Cover" loading="lazy" />
+            <span>01 // BRAND GUIDELINES COVER</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-22.jpg" data-plate-title="02 // LOGO CONCEPT &amp; IDEA">
+            <img src="./assets/gallery/artboard-22.jpg" alt="Vortex Logo Idea" loading="lazy" />
+            <span>02 // LOGO CONCEPT &amp; IDEA</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-23.jpg" data-plate-title="03 // SWIRL BRAND MARK">
+            <img src="./assets/gallery/artboard-23.jpg" alt="Vortex Brand Mark Construction" loading="lazy" />
+            <span>03 // SWIRL BRAND MARK</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-24.jpg" data-plate-title="04 // LOGO STRUCTURE ANATOMY">
+            <img src="./assets/gallery/artboard-24.jpg" alt="Vortex Logo Structure" loading="lazy" />
+            <span>04 // LOGO STRUCTURE ANATOMY</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-25.jpg" data-plate-title="05 // CONSTRUCTION GRID">
+            <img src="./assets/gallery/artboard-25.jpg" alt="Vortex Logo on Grid" loading="lazy" />
+            <span>05 // CONSTRUCTION GRID</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-26.jpg" data-plate-title="06 // PRIMARY SAFE CLEARSPACE">
+            <img src="./assets/gallery/artboard-26.jpg" alt="Vortex Safe Distance Primary" loading="lazy" />
+            <span>06 // PRIMARY SAFE CLEARSPACE</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-27.jpg" data-plate-title="07 // COMPACT MARK CLEARSPACE">
+            <img src="./assets/gallery/artboard-27.jpg" alt="Vortex Safe Distance Compact" loading="lazy" />
+            <span>07 // COMPACT MARK CLEARSPACE</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-28.jpg" data-plate-title="08 // COLOR SYSTEM (#B31F59 / #F79026)">
+            <img src="./assets/gallery/artboard-28.jpg" alt="Vortex Color Scheme" loading="lazy" />
+            <span>08 // COLOR SYSTEM &amp; TINTS</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-30.jpg" data-plate-title="09 // LOGO COLOR APPLICATION">
+            <img src="./assets/gallery/artboard-30.jpg" alt="Vortex Logo Color Combinations" loading="lazy" />
+            <span>09 // LOGO COLOR APPLICATION</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-32.jpg" data-plate-title="10 // MINIMUM SCALING SIZES">
+            <img src="./assets/gallery/artboard-32.jpg" alt="Vortex Minimum Logo Size" loading="lazy" />
+            <span>10 // MINIMUM SCALING SIZES</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-33.jpg" data-plate-title="11 // BRAND MARK OVER PHOTO">
+            <img src="./assets/gallery/artboard-33.jpg" alt="Vortex Swirl Logo Over Band Photo" loading="lazy" />
+            <span>11 // BRAND MARK OVER PHOTO</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-34.jpg" data-plate-title="12 // MONOCHROME STAGE KEY VISUAL">
+            <img src="./assets/gallery/artboard-34.jpg" alt="Vortex Monochrome Stage Photo" loading="lazy" />
+            <span>12 // MONOCHROME STAGE KEY VISUAL</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-35.jpg" data-plate-title="13 // AMBER LOCKUP BANNER">
+            <img src="./assets/gallery/artboard-35.jpg" alt="Vortex Amber Banner Lockup" loading="lazy" />
+            <span>13 // AMBER LOCKUP BANNER</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-41.jpg" data-plate-title="14 // STUDIO BUSINESS CARDS">
+            <img src="./assets/gallery/artboard-41.jpg" alt="Vortex Business Card System" loading="lazy" />
+            <span>14 // STUDIO BUSINESS CARDS</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-45.jpg" data-plate-title="15 // LETTERHEAD SYSTEM">
+            <img src="./assets/gallery/artboard-45.jpg" alt="Vortex Letterhead Stationery" loading="lazy" />
+            <span>15 // LETTERHEAD SYSTEM</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-47.jpg" data-plate-title="16 // NO.1 CRIMSON ENVELOPE">
+            <img src="./assets/gallery/artboard-47.jpg" alt="Vortex Crimson Envelopes" loading="lazy" />
+            <span>16 // NO.1 CRIMSON ENVELOPE</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-50.jpg" data-plate-title="17 // STAGE BANNER VARIATION A">
+            <img src="./assets/gallery/artboard-50.jpg" alt="Vortex Stage Banner Lockup" loading="lazy" />
+            <span>17 // STAGE BANNER VARIATION A</span>
+          </button>
+          <button type="button" class="plate-card" data-plate-src="./assets/gallery/artboard-51.jpg" data-plate-title="18 // STAGE BANNER MARK ONLY">
+            <img src="./assets/gallery/artboard-51.jpg" alt="Vortex Stage Swirl Mark" loading="lazy" />
+            <span>18 // STAGE BANNER MARK ONLY</span>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- =========================================================
+         RECORDINGS VIEW (Figma Node 230:1443)
+         ========================================================= -->
+    <section
+      id="view-recordings"
+      class="view view-page view-recordings"
+      aria-label="Recordings"
+      data-node-id="230:1443"
+      hidden
+    >
+      <div class="bg-texture-layer bg-texture--shrink-a" aria-hidden="true"></div>
+      <header class="site-header">
+        <a href="#home" class="brand-link" aria-label="Vortex Home" data-nav="home">
+          <img
+            src="./assets/brand-mark-white.svg"
+            alt="Vortex"
+            class="brand-mark"
+            width="109"
+            height="39"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-controls="nav-menu-overlay"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </header>
+
+      <main class="page-main">
+        <div class="page-head">
+          <div class="page-kicker-row">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="page-kicker">CATALOGUE ARCHIVE // VTX-001 &mdash; VTX-006</span>
+            <span class="page-kicker">ANALOGUE &amp; DUBPLATE MASTERS</span>
+          </div>
+          <h1 class="page-title">recordings</h1>
+          <p class="page-lead">
+            Heavyweight 180g pressings, direct-to-acetate dubplates, and unedited
+            live warehouse captures recorded at Vortex Studio, Copenhagen.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="toolbar" aria-label="Filter releases by format">
+          <button type="button" class="filter-pill is-active" data-rec-filter="all">
+            all releases (06)
+          </button>
+          <button type="button" class="filter-pill" data-rec-filter="vinyl">
+            12&quot; vinyl
+          </button>
+          <button type="button" class="filter-pill" data-rec-filter="dubplate">
+            dubplate
+          </button>
+          <button type="button" class="filter-pill" data-rec-filter="live">
+            live session
+          </button>
+        </div>
+
+        <div class="recordings-layout">
+          <!-- Featured Studio Master Monitor -->
+          <article class="rec-monitor" id="rec-monitor" aria-live="polite">
+            <div class="rec-monitor-media">
+              <img
+                id="rec-cover"
+                src="./assets/media/rec-vinyl.jpg"
+                alt="VTX-001 Static Chambers LP vinyl sleeve"
+                class="rec-cover-img"
+              />
+              <span id="rec-badge" class="rec-badge">VTX-001 // 12&quot; 180G VINYL</span>
+            </div>
+
+            <div class="rec-monitor-body">
+              <div class="rec-meta-top">
+                <span id="rec-artist" class="rec-artist">KAELEN NOIR</span>
+                <span id="rec-specs" class="rec-specs">2024 &bull; 134 BPM &bull; COPENHAGEN</span>
+              </div>
+
+              <h2 id="rec-title" class="rec-title">STATIC CHAMBERS LP</h2>
+              <p id="rec-notes" class="rec-notes">
+                Recorded live through an overdriven Studer 169 desk into 1/4-inch tape.
+                Deep sub-harmonic kicks meet metallic tape saturation and nocturnal
+                industrial arpeggios.
+              </p>
+
+              <!-- Interactive Studio Monitor Player -->
+              <div class="studio-player" id="studio-player">
+                <button
+                  type="button"
+                  class="player-toggle-btn"
+                  id="player-toggle-btn"
+                  aria-pressed="false"
+                >
+                  <span class="player-icon" aria-hidden="true"></span>
+                  <span id="player-btn-label">preview master</span>
+                </button>
+
+                <div class="player-meter" id="player-meter" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+
+                <span class="player-time" id="player-time">00:00 / 05:42</span>
+              </div>
+
+              <ol class="rec-tracklist" id="rec-tracklist" aria-label="Tracklist"></ol>
+            </div>
+          </article>
+
+          <!-- Release Index Rows -->
+          <div class="rec-list" id="rec-list" role="list">
+            <button
+              type="button"
+              class="rec-row is-selected"
+              data-release-id="VTX-001"
+              data-format="vinyl"
+            >
+              <span class="rec-row-flow" aria-hidden="true"></span>
+              <span class="rec-row-inner">
+                <span class="rec-row-cat">VTX-001</span>
+                <span class="rec-row-main">
+                  <strong>STATIC CHAMBERS LP</strong>
+                  <small>KAELEN NOIR &mdash; INDUSTRIAL TECHNO / 12&quot; VINYL</small>
+                </span>
+                <span class="rec-row-year">2024</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="rec-row"
+              data-release-id="VTX-002"
+              data-format="dubplate"
+            >
+              <span class="rec-row-flow" aria-hidden="true"></span>
+              <span class="rec-row-inner">
+                <span class="rec-row-cat">VTX-002</span>
+                <span class="rec-row-main">
+                  <strong>SUBTERRANEAN DUBPLATE 04</strong>
+                  <small>MARA SOLIS &mdash; BROKEN ACID / ACETATE CUT</small>
+                </span>
+                <span class="rec-row-year">2024</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="rec-row"
+              data-release-id="VTX-003"
+              data-format="live"
+            >
+              <span class="rec-row-flow" aria-hidden="true"></span>
+              <span class="rec-row-inner">
+                <span class="rec-row-cat">VTX-003</span>
+                <span class="rec-row-main">
+                  <strong>LIVE AT K&Oslash;DBYEN BUNKER</strong>
+                  <small>VORTEX SOUND SYSTEM &mdash; HARDGROOVE / WAREHOUSE PA</small>
+                </span>
+                <span class="rec-row-year">2024</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="rec-row"
+              data-release-id="VTX-004"
+              data-format="live"
+            >
+              <span class="rec-row-flow" aria-hidden="true"></span>
+              <span class="rec-row-inner">
+                <span class="rec-row-cat">VTX-004</span>
+                <span class="rec-row-main">
+                  <strong>FEEDBACK &amp; IRON TAPE</strong>
+                  <small>S&Oslash;REN FROST &mdash; POST-PUNK / 2&quot; REEL SESSION</small>
+                </span>
+                <span class="rec-row-year">2023</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="rec-row"
+              data-release-id="VTX-005"
+              data-format="vinyl"
+            >
+              <span class="rec-row-flow" aria-hidden="true"></span>
+              <span class="rec-row-inner">
+                <span class="rec-row-cat">VTX-005</span>
+                <span class="rec-row-main">
+                  <strong>PROJECT VOR-TEX-X LP</strong>
+                  <small>VORTEX COLLECTIVE &mdash; GATEFOLD 12&quot; EDITION</small>
+                </span>
+                <span class="rec-row-year">2024</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="rec-row"
+              data-release-id="VTX-006"
+              data-format="dubplate"
+            >
+              <span class="rec-row-flow" aria-hidden="true"></span>
+              <span class="rec-row-inner">
+                <span class="rec-row-cat">VTX-006</span>
+                <span class="rec-row-main">
+                  <strong>VORTEX NO.9 SESSION CUT</strong>
+                  <small>LUKAS VEGA &mdash; CRIMSON SLEEVE ARCHIVE</small>
+                </span>
+                <span class="rec-row-year">2024</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="rec-packaging-strip">
+          <img
+            src="./assets/gallery/artboard-76.jpg"
+            alt="Vortex Vinyl Album Gatefold and Label Design Mockup"
+            class="rec-packaging-img"
+            loading="lazy"
+          />
+          <div class="rec-packaging-meta">
+            <span class="dossier-code">PHYSICAL ARCHIVE // PACKAGING SYSTEM</span>
+            <h3>HAND-STAMPED LABELS &amp; GATEFOLD SLEEVE ARCHITECTURE</h3>
+            <p>
+              All Vortex 12&quot; pressings ship in heavyweight 350gsm reverse-board
+              jackets with numbered center labels and custom anti-static inner sleeves.
+            </p>
+          </div>
+        </div>
+
+        <nav class="about-pager about-pager--both page-footer-pager" aria-label="Section navigation">
+          <a href="#home" class="pager-btn pager-btn--prev" data-nav="home">
+            <span class="play-triangle play-triangle--left" aria-hidden="true"></span>
+            <span class="pager-label">home</span>
+          </a>
+          <a href="#artists" class="pager-btn pager-btn--next" data-nav="artists">
+            <span class="pager-label">artists</span>
+            <span class="play-triangle play-triangle--right" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </main>
+    </section>
+
+    <!-- =========================================================
+         ARTISTS VIEW
+         ========================================================= -->
+    <section
+      id="view-artists"
+      class="view view-page view-artists"
+      aria-label="Artists"
+      hidden
+    >
+      <div class="bg-texture-layer bg-texture--ring" aria-hidden="true"></div>
+      <header class="site-header">
+        <a href="#home" class="brand-link" aria-label="Vortex Home" data-nav="home">
+          <img
+            src="./assets/brand-mark-white.svg"
+            alt="Vortex"
+            class="brand-mark"
+            width="109"
+            height="39"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-controls="nav-menu-overlay"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </header>
+
+      <main class="page-main">
+        <div class="page-head">
+          <div class="page-kicker-row">
+            <span class="live-dot live-dot--amber" aria-hidden="true"></span>
+            <span class="page-kicker">RESIDENT ROSTER &amp; LIVE UNITS</span>
+            <span class="page-kicker">BOOKINGS // STUDIO &amp; TOURING</span>
+          </div>
+          <h1 class="page-title">artists</h1>
+          <p class="page-lead">
+            Producers, instrumentalists, and live hardware outfits shaping the Vortex
+            underground sound movement across Copenhagen, Berlin, and Milan.
+          </p>
+        </div>
+
+        <!-- Wide Live Events Banner -->
+        <figure class="artists-banner">
+          <img
+            src="./assets/media/live-pit-fisheye.jpg"
+            alt="Wide-angle monochrome underground live club floor performance"
+            class="artists-banner-img"
+          />
+          <figcaption class="artists-banner-caption">
+            <span>LIVE EVENTS // BUNKER HARDWARE &amp; FULL-STACK SESSIONS</span>
+            <span>TOUR SCHEDULE 2024 &mdash; 2025</span>
+          </figcaption>
+        </figure>
+
+        <!-- 4-Card Artist Roster Grid -->
+        <div class="artists-grid" id="artists-grid">
+          <button type="button" class="artist-card is-selected" data-artist-id="frost">
+            <div class="artist-media">
+              <img
+                src="./assets/media/artist-guitar.jpg"
+                alt="Soren Frost performing baritone guitar live"
+                class="artist-img"
+              />
+              <span class="artist-index">01</span>
+            </div>
+            <div class="artist-meta">
+              <h2 class="artist-name">s&oslash;ren frost</h2>
+              <p class="artist-role">BARITONE GUITAR &bull; TAPE LOOPS</p>
+            </div>
+          </button>
+
+          <button type="button" class="artist-card" data-artist-id="vance">
+            <div class="artist-media">
+              <img
+                src="./assets/media/artist-vocal.jpg"
+                alt="Mira Vance live vocal performance"
+                class="artist-img"
+              />
+              <span class="artist-index">02</span>
+            </div>
+            <div class="artist-meta">
+              <h2 class="artist-name">mira vance</h2>
+              <p class="artist-role">VOCALS &bull; HARDWARE SYNTH</p>
+            </div>
+          </button>
+
+          <button type="button" class="artist-card" data-artist-id="kinetik">
+            <div class="artist-media">
+              <img
+                src="./assets/media/artist-crowd.jpg"
+                alt="Kinetik Riot warehouse crowd and live PA"
+                class="artist-img"
+              />
+              <span class="artist-index">03</span>
+            </div>
+            <div class="artist-meta">
+              <h2 class="artist-name">kinetik riot</h2>
+              <p class="artist-role">AV COLLECTIVE &bull; LIVE PA</p>
+            </div>
+          </button>
+
+          <button type="button" class="artist-card" data-artist-id="krol">
+            <div class="artist-media">
+              <img
+                src="./assets/media/artist-drums.jpg"
+                alt="Tomasz Krol acoustic kit and triggered percussion"
+                class="artist-img"
+              />
+              <span class="artist-index">04</span>
+            </div>
+            <div class="artist-meta">
+              <h2 class="artist-name">tomasz krol</h2>
+              <p class="artist-role">TRIGGER DRUMS &bull; MODULAR</p>
+            </div>
+          </button>
+
+          <button type="button" class="artist-card" data-artist-id="vega">
+            <div class="artist-media">
+              <img
+                src="./assets/gallery/photo-bassist.jpg"
+                alt="Lukas Vega monochrome live bass rig performance"
+                class="artist-img"
+              />
+              <span class="artist-index">05</span>
+            </div>
+            <div class="artist-meta">
+              <h2 class="artist-name">lukas vega</h2>
+              <p class="artist-role">AMPLIFIED BASS &bull; DUB CUTS</p>
+            </div>
+          </button>
+
+          <button type="button" class="artist-card" data-artist-id="static">
+            <div class="artist-media">
+              <img
+                src="./assets/gallery/photo-live-blur-a.jpg"
+                alt="Static Youth blurred raw garage post-punk trio"
+                class="artist-img"
+              />
+              <span class="artist-index">06</span>
+            </div>
+            <div class="artist-meta">
+              <h2 class="artist-name">static youth</h2>
+              <p class="artist-role">NOISE PUNK &bull; LIVE TRIO</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Selected Artist Dossier Panel -->
+        <aside class="artist-dossier" id="artist-dossier" aria-live="polite">
+          <div class="dossier-col dossier-col--bio">
+            <span id="dossier-code" class="dossier-code">ROSTER FILE // VTX-A01</span>
+            <h3 id="dossier-name" class="dossier-name">S&Oslash;REN FROST</h3>
+            <p id="dossier-bio" class="dossier-bio"></p>
+          </div>
+          <div class="dossier-col dossier-col--specs">
+            <div class="dossier-stat">
+              <span class="dossier-label">SIGNAL CHAIN</span>
+              <span id="dossier-gear" class="dossier-val"></span>
+            </div>
+            <div class="dossier-stat">
+              <span class="dossier-label">NEXT LIVE DATE</span>
+              <span id="dossier-date" class="dossier-val"></span>
+            </div>
+            <div class="dossier-actions">
+              <a
+                href="#recordings"
+                class="action-btn action-btn--dark"
+                data-nav="recordings"
+                id="dossier-release-link"
+              >
+                hear release in catalogue
+              </a>
+              <a
+                href="mailto:vortex@records.studio?subject=Artist%20Booking%20Inquiry"
+                class="action-btn action-btn--outline"
+              >
+                booking desk
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Upcoming Live Events & Past Stage Archive (Scenes with Performers & Crowds) -->
+        <section class="shows-section" aria-label="Upcoming Live Shows and Event Archive">
+          <div class="shows-head">
+            <div>
+              <div class="page-kicker-row">
+                <span class="live-dot live-dot--amber" aria-hidden="true"></span>
+                <span class="page-kicker">LIVE SCHEDULE // UPCOMING SHOWS &amp; BUNKER ARCHIVE</span>
+              </div>
+              <h2 class="shows-title">upcoming live events</h2>
+            </div>
+            <a href="#newsletter" class="action-btn action-btn--crimson" data-nav="newsletter">
+              get warehouse coordinates
+            </a>
+          </div>
+
+          <div class="shows-grid">
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/media/live-crowd-surf.webp"
+                  alt="Crowdsurfer over jammed underground club crowd"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">NOV 22 // COPENHAGEN</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">REFSHALE&Oslash;EN BUNKER &bull; DOORS 23:00</span>
+                <h3>STATIC YOUTH + KINETIK RIOT</h3>
+                <p>Quadraphonic warehouse PA, direct tape echo chains, and unannounced guest noise sets.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/gallery/photo-punk-crowd.jpg"
+                  alt="Live crowd surging at stage barrier under harsh lights"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">NOV 30 // CHRISTIANIA</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">LOPPEN HALL &bull; ONE-TAKE RECORDING</span>
+                <h3>S&Oslash;REN FROST QUARTET</h3>
+                <p>Amplified baritone guitar walls tracked live onto 2-inch magnetic tape for VTX-007.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/media/duo-editorial.jpg"
+                  alt="Industrial electronic duo monochrome portrait"
+                  class="show-img show-img--duo"
+                  loading="lazy"
+                />
+                <span class="show-date">DEC 06 // BERLIN</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">TRESOR GLOBUS &bull; LABEL SHOWCASE</span>
+                <h3>MIRA VANCE &amp; VORTEX DUO</h3>
+                <p>Ribbon-mic vocal processing paired with brutalist electro hardware percussion.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/media/live-duo-purple.jpg"
+                  alt="Electronic vocalist and synth operator performing live"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">DEC 14 // MILAN</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">MACAO ARCHIVE HALL &bull; 01:00 SET</span>
+                <h3>VORTEX SOUND SYSTEM</h3>
+                <p>Hardware synth and microphone overload night presented with acetates cut on site.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/gallery/photo-festival-gate.jpg"
+                  alt="Crowded night pier festival stage lights"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">DEC 21 // CPH PIER 4</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">SOLSTICE INDUSTRIAL STAGE &bull; ALL NIGHT</span>
+                <h3>WINTER BUNKER CIRCUIT</h3>
+                <p>Full label bill closing the year across both outdoor horn stacks and concrete Room A.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/gallery/photo-band-raw.jpg"
+                  alt="Band rehearsing together in raw concrete bunker"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">JAN 11 // WARSAW</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">JASNA 1 ROOM 2 &bull; HYBRID LIVE</span>
+                <h3>TOMASZ KROL + LUKAS VEGA</h3>
+                <p>Triggered acoustic drum shells locked to twin 4x12 bass stacks and spring tanks.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/gallery/photo-live-blur-b.jpg"
+                  alt="Slow-shutter live post-punk performance motion"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">JAN 18 // COPENHAGEN</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">VEGA BASEMENT &bull; ARCHIVE SESSION</span>
+                <h3>NOISE UNIT FLOOR TEST</h3>
+                <p>Open-floor hardware improvisation recorded straight to master acetate reels.</p>
+              </div>
+            </article>
+
+            <article class="show-card">
+              <div class="show-media">
+                <img
+                  src="./assets/media/live-punk-mic.jpg"
+                  alt="Monochrome club gig vocalist leaning into crowd"
+                  class="show-img"
+                  loading="lazy"
+                />
+                <span class="show-date">FEB 02 // HAMBURG</span>
+              </div>
+              <div class="show-meta">
+                <span class="show-venue">HAFENKLANG &bull; ZERO BARRIER GIG</span>
+                <h3>STATIC YOUTH EUROPEAN LEG</h3>
+                <p>No stage barricades, no click tracks—pure floor amplification from midnight onward.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <nav class="about-pager about-pager--both page-footer-pager" aria-label="Section navigation">
+          <a href="#recordings" class="pager-btn pager-btn--prev" data-nav="recordings">
+            <span class="play-triangle play-triangle--left" aria-hidden="true"></span>
+            <span class="pager-label">recordings</span>
+          </a>
+          <a href="#merchandise" class="pager-btn pager-btn--next" data-nav="merchandise">
+            <span class="pager-label">merchandise</span>
+            <span class="play-triangle play-triangle--right" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </main>
+    </section>
+
+    <!-- =========================================================
+         MERCHANDISE VIEW
+         ========================================================= -->
+    <section
+      id="view-merchandise"
+      class="view view-page view-merchandise"
+      aria-label="Merchandise"
+      hidden
+    >
+      <div class="bg-texture-layer bg-texture--bubble" aria-hidden="true"></div>
+      <header class="site-header">
+        <a href="#home" class="brand-link" aria-label="Vortex Home" data-nav="home">
+          <img
+            src="./assets/brand-mark-white.svg"
+            alt="Vortex"
+            class="brand-mark"
+            width="109"
+            height="39"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-controls="nav-menu-overlay"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </header>
+
+      <main class="page-main">
+        <div class="merch-header-split">
+          <div class="page-head">
+            <div class="page-kicker-row">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span class="page-kicker">SMALL-BATCH STUDIO EDITIONS</span>
+              <span class="page-kicker">DISPATCHED FROM COPENHAGEN</span>
+            </div>
+            <h1 class="page-title">merchandise</h1>
+            <p class="page-lead">
+              Hand-pulled silkscreen posters, heavyweight garments, photographic zines,
+              and numbered studio test pressings. Never reprinted once sold out.
+            </p>
+          </div>
+
+          <button type="button" class="bag-summary-btn" id="bag-toggle-btn">
+            <span class="bag-label">EDITION BAG</span>
+            <span class="bag-count" id="bag-count">00 ITEMS &bull; &euro;0</span>
+          </button>
+        </div>
+
+        <div class="merch-grid" id="merch-grid">
+          <!-- ED-01 -->
+          <article class="merch-card" data-item-id="ED-01">
+            <div class="merch-media">
+              <img
+                src="./assets/media/merch-poster.jpg"
+                alt="Vortex Movement Silkscreen Poster"
+                class="merch-img"
+              />
+              <span class="merch-tag">EDITION / 100</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-01 // PRINT</span>
+                <span class="merch-price">&euro;35</span>
+              </div>
+              <h2 class="merch-title">MOVEMENT SILKSCREEN POSTER</h2>
+              <p class="merch-desc">
+                A1 archival 300gsm matte cotton paper. Hand-pulled two-pass ink with
+                embossed studio chop stamp.
+              </p>
+              <div class="merch-controls">
+                <span class="merch-spec-pill">A1 // 594 &times; 841MM</span>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-01">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-02 -->
+          <article class="merch-card" data-item-id="ED-02">
+            <div class="merch-media">
+              <img
+                src="./assets/media/merch-zine.jpg"
+                alt="Noise Issue 04 Studio Zine and Flexi-Disc"
+                class="merch-img"
+              />
+              <span class="merch-tag">PRINT + FLEXI</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-02 // PUBLICATION</span>
+                <span class="merch-price">&euro;24</span>
+              </div>
+              <h2 class="merch-title">NOISE ISSUE 04 &amp; 7&quot; FLEXI</h2>
+              <p class="merch-desc">
+                84-page risograph monochrome photo documentary of European underground
+                bunkers, bound with an unreleased 7&quot; flexi cut.
+              </p>
+              <div class="merch-controls">
+                <span class="merch-spec-pill">84PP + 45RPM FLEXI</span>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-02">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-03 -->
+          <article class="merch-card" data-item-id="ED-03">
+            <div class="merch-media">
+              <img
+                src="./assets/gallery/artboard-83.jpg"
+                alt="Vortex Oversized Swirl Hoodie front and back mockup"
+                class="merch-img"
+              />
+              <span class="merch-tag">480GSM COTTON</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-03 // APPAREL</span>
+                <span class="merch-price">&euro;85</span>
+              </div>
+              <h2 class="merch-title">TRANSMISSION SWIRL HOODIE</h2>
+              <p class="merch-desc">
+                Heavyweight brushed fleece featuring oversized crimson/amber Vortex chest
+                wordmark and full back swirl emblem.
+              </p>
+              <div class="merch-controls">
+                <div class="size-group" role="group" aria-label="Select hoodie size">
+                  <button type="button" class="size-pill" data-size="S">S</button>
+                  <button type="button" class="size-pill is-active" data-size="M">M</button>
+                  <button type="button" class="size-pill" data-size="L">L</button>
+                  <button type="button" class="size-pill" data-size="XL">XL</button>
+                </div>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-03">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-04 -->
+          <article class="merch-card" data-item-id="ED-04">
+            <div class="merch-media">
+              <img
+                src="./assets/media/rec-vinyl.jpg"
+                alt="VTX-001 Test Pressing White Label Bundle"
+                class="merch-img"
+              />
+              <span class="merch-tag">30 COPIES ONLY</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-04 // TEST PRESS</span>
+                <span class="merch-price">&euro;48</span>
+              </div>
+              <h2 class="merch-title">VTX-001 WHITE LABEL BUNDLE</h2>
+              <p class="merch-desc">
+                Hand-stamped test pressing of Static Chambers LP paired with anti-static
+                Vortex heavyweight felt slipmat.
+              </p>
+              <div class="merch-controls">
+                <span class="merch-spec-pill">NUMBERED 01&ndash;30</span>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-04">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-05 -->
+          <article class="merch-card" data-item-id="ED-05">
+            <div class="merch-media">
+              <img
+                src="./assets/gallery/artboard-81.jpg"
+                alt="Vortex Crimson Bunker Photo Tee"
+                class="merch-img"
+              />
+              <span class="merch-tag">STUDIO TEE</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-05 // APPAREL</span>
+                <span class="merch-price">&euro;42</span>
+              </div>
+              <h2 class="merch-title">CRIMSON BUNKER PHOTO TEE</h2>
+              <p class="merch-desc">
+                Dyed deep crimson 260gsm combed cotton tee screenprinted with Vortex live
+                stage contact sheet and amber seal.
+              </p>
+              <div class="merch-controls">
+                <div class="size-group" role="group" aria-label="Select tee size">
+                  <button type="button" class="size-pill" data-size="S">S</button>
+                  <button type="button" class="size-pill is-active" data-size="M">M</button>
+                  <button type="button" class="size-pill" data-size="L">L</button>
+                  <button type="button" class="size-pill" data-size="XL">XL</button>
+                </div>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-05">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-06 -->
+          <article class="merch-card" data-item-id="ED-06">
+            <div class="merch-media">
+              <img
+                src="./assets/gallery/artboard-85.jpg"
+                alt="Vortex Heavy Record Tote Bag"
+                class="merch-img"
+              />
+              <span class="merch-tag">12&quot; RECORD FIT</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-06 // CARRY</span>
+                <span class="merch-price">&euro;28</span>
+              </div>
+              <h2 class="merch-title">MOVEMENT 12&quot; RECORD TOTE</h2>
+              <p class="merch-desc">
+                16oz unbleached heavy canvas gusseted to carry up to twelve 180g LP
+                sleeves. Reinforced stitch &amp; woven Vortex tag.
+              </p>
+              <div class="merch-controls">
+                <span class="merch-spec-pill">16OZ NATURAL CANVAS</span>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-06">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-07 -->
+          <article class="merch-card" data-item-id="ED-07">
+            <div class="merch-media">
+              <img
+                src="./assets/gallery/artboard-69.jpg"
+                alt="Vortex Street Wheatpaste Lineup Poster Pack"
+                class="merch-img"
+              />
+              <span class="merch-tag">3-SHEET PACK</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-07 // STREET PRINT</span>
+                <span class="merch-price">&euro;38</span>
+              </div>
+              <h2 class="merch-title">WHEATPASTE POSTER TRIPTYCH</h2>
+              <p class="merch-desc">
+                Three folded 70 &times; 100cm duotone lineup posters from the Copenhagen
+                Bunker campaign. Raw uncoated stock.
+              </p>
+              <div class="merch-controls">
+                <span class="merch-spec-pill">B1 OFFSET // SET OF 3</span>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-07">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ED-08 -->
+          <article class="merch-card" data-item-id="ED-08">
+            <div class="merch-media">
+              <img
+                src="./assets/gallery/artboard-49.jpg"
+                alt="Vortex Studio Stationery and Promotional CD Pack"
+                class="merch-img"
+              />
+              <span class="merch-tag">BRAND KIT</span>
+            </div>
+            <div class="merch-body">
+              <div class="merch-top">
+                <span class="merch-code">ED-08 // STATIONERY</span>
+                <span class="merch-price">&euro;30</span>
+              </div>
+              <h2 class="merch-title">STUDIO STATIONERY &amp; PROMO KIT</h2>
+              <p class="merch-desc">
+                Collector pack uniting crimson No.1 envelopes, debossed studio business
+                cards, letterhead sheets &amp; No.9 demo CD.
+              </p>
+              <div class="merch-controls">
+                <span class="merch-spec-pill">ARCHIVE STATIONERY SET</span>
+                <button type="button" class="action-btn action-btn--dark" data-add-merch="ED-08">
+                  add to bag
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Expandable Reservation Drawer -->
+        <aside class="bag-drawer" id="bag-drawer" hidden>
+          <div class="bag-drawer-head">
+            <h3>STUDIO RESERVATION BAG</h3>
+            <button type="button" class="bag-clear-btn" id="bag-clear-btn">clear bag</button>
+          </div>
+          <div id="bag-items" class="bag-items"></div>
+          <form id="bag-order-form" class="bag-order-form">
+            <input
+              type="email"
+              id="bag-email"
+              class="brutal-input"
+              placeholder="YOUR@EMAIL.COM FOR STUDIO INVOICE"
+              required
+            />
+            <button type="submit" class="action-btn action-btn--crimson">
+              reserve edition order
+            </button>
+          </form>
+          <p id="bag-status" class="form-status" aria-live="polite"></p>
+        </aside>
+
+        <nav class="about-pager about-pager--both page-footer-pager" aria-label="Section navigation">
+          <a href="#artists" class="pager-btn pager-btn--prev" data-nav="artists">
+            <span class="play-triangle play-triangle--left" aria-hidden="true"></span>
+            <span class="pager-label">artists</span>
+          </a>
+          <a href="#newsletter" class="pager-btn pager-btn--next" data-nav="newsletter">
+            <span class="pager-label">newsletter</span>
+            <span class="play-triangle play-triangle--right" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </main>
+    </section>
+
+    <!-- =========================================================
+         NEWSLETTER & STUDIO CONTACT VIEW
+         ========================================================= -->
+    <section
+      id="view-newsletter"
+      class="view view-page view-newsletter"
+      aria-label="Newsletter"
+      hidden
+    >
+      <div class="bg-texture-layer bg-texture--corner" aria-hidden="true"></div>
+      <header class="site-header">
+        <a href="#home" class="brand-link" aria-label="Vortex Home" data-nav="home">
+          <img
+            src="./assets/brand-mark-white.svg"
+            alt="Vortex"
+            class="brand-mark"
+            width="109"
+            height="39"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-controls="nav-menu-overlay"
+          aria-expanded="false"
+          data-menu-open
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </header>
+
+      <main class="page-main">
+        <div class="page-head">
+          <div class="page-kicker-row">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span class="page-kicker">FREQUENCY DISPATCHES</span>
+            <span class="page-kicker">NO ALGORITHMS &bull; DIRECT LIST</span>
+          </div>
+          <h1 class="page-title">newsletter</h1>
+          <p class="page-lead">
+            48-hour early links to numbered dubplate runs, unannounced warehouse
+            coordinates, and open analog studio booking windows.
+          </p>
+        </div>
+
+        <div class="newsletter-split">
+          <!-- Left: Editorial Log & Brand Lockup -->
+          <div class="dispatch-archive">
+            <div class="lockup-card">
+              <img
+                src="./assets/logo-underground-white.svg"
+                alt="VORTEX — Underground Sound Movement"
+                class="lockup-svg"
+                width="590"
+                height="92"
+              />
+              <p class="lockup-note">
+                REFSHALEVEJ 163A, 1432 K&Oslash;BENHAVN K &mdash; DENMARK<br />
+                MON&ndash;SUN // TAPE TRACKING, DUB CUTTING &amp; LATE-NIGHT MIXDOWN
+              </p>
+            </div>
+
+            <div class="dispatch-log">
+              <h2 class="subhead-mono">RECENT DISPATCH LOG</h2>
+              <article class="dispatch-entry">
+                <span class="dispatch-no">#014</span>
+                <div>
+                  <h3>AUTUMN 2&quot; TAPE BOOKING WINDOWS</h3>
+                  <p>Fourteen late-night engineering slots unlocked for independent live acts in October&ndash;November.</p>
+                </div>
+              </article>
+              <article class="dispatch-entry">
+                <span class="dispatch-no">#013</span>
+                <div>
+                  <h3>VTX-001 SECOND 180G REPRESSING</h3>
+                  <p>200 extra heavyweight copies stamped at Optimal; first access sent exclusively to list members.</p>
+                </div>
+              </article>
+              <article class="dispatch-entry">
+                <span class="dispatch-no">#012</span>
+                <div>
+                  <h3>K&Oslash;DBYEN BUNKER SOUND TEST 04:00&ndash;LATE</h3>
+                  <p>Four-point horn stack test featuring Kinetik Riot, Mira Vance &amp; Tomasz Krol live.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Dark Signal Subscribe Terminal -->
+          <div class="signal-terminal">
+            <img
+              src="./assets/logo-underground-white.svg"
+              alt="Vortex Underground Sound Movement"
+              class="terminal-logo"
+              width="590"
+              height="92"
+            />
+
+            <h2 class="terminal-heading">LOCK INTO THE SIGNAL</h2>
+            <p class="terminal-copy">
+              One encrypted dispatch per month. Unsubscribe in a single click. Zero
+              third-party tracking.
+            </p>
+
+            <form id="newsletter-form" class="newsletter-form">
+              <label class="field-group">
+                <span class="field-label">EMAIL ADDRESS *</span>
+                <input
+                  type="email"
+                  id="nl-email"
+                  class="brutal-input brutal-input--dark"
+                  placeholder="LISTENER@DOMAIN.COM"
+                  required
+                />
+              </label>
+
+              <label class="field-group">
+                <span class="field-label">CITY / SCENE (OPTIONAL)</span>
+                <input
+                  type="text"
+                  id="nl-city"
+                  class="brutal-input brutal-input--dark"
+                  placeholder="COPENHAGEN / BERLIN / MILAN"
+                />
+              </label>
+
+              <div class="field-group">
+                <span class="field-label">SIGNAL CHANNELS</span>
+                <div class="interest-row">
+                  <label class="check-pill">
+                    <input type="checkbox" value="vinyl" checked />
+                    <span>vinyl &amp; test pressings</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="events" checked />
+                    <span>bunker nights</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" value="studio" />
+                    <span>studio bookings</span>
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="action-btn action-btn--light action-btn--full">
+                transmit subscription
+              </button>
+              <p id="nl-status" class="form-status form-status--dark" aria-live="polite"></p>
+            </form>
+
+            <div class="terminal-contact-grid">
+              <div>
+                <span class="tc-label">STUDIO DESK</span>
+                <a href="mailto:vortex@records.studio" class="tc-val">vortex@records.studio</a>
+              </div>
+              <div>
+                <span class="tc-label">TELEPHONE</span>
+                <a href="tel:+4543760908" class="tc-val">(+45) 43 76 09 08</a>
+              </div>
+              <div>
+                <span class="tc-label">SOCIAL SIGNAL</span>
+                <a
+                  href="https://instagram.com/vortexrecords"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="tc-val"
+                >@vortexrecords</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nl-facility-strip" aria-label="Studio Facility Previews">
+          <figure class="nl-fac-card">
+            <img src="./assets/gallery/artboard-56.jpg" alt="Studio Reception Check-in" loading="lazy" />
+            <figcaption>RECEPTION // SESSION CHECK-IN</figcaption>
+          </figure>
+          <figure class="nl-fac-card">
+            <img src="./assets/gallery/artboard-59.jpg" alt="Room A Mixing Console" loading="lazy" />
+            <figcaption>CONTROL DESK // BOOKING OPEN</figcaption>
+          </figure>
+          <figure class="nl-fac-card">
+            <img src="./assets/gallery/artboard-41.jpg" alt="Press and A&amp;R Contacts" loading="lazy" />
+            <figcaption>DIRECT A&amp;R / PRESS CARDS</figcaption>
+          </figure>
+        </div>
+
+        <nav class="about-pager about-pager--both page-footer-pager" aria-label="Section navigation">
+          <a href="#merchandise" class="pager-btn pager-btn--prev" data-nav="merchandise">
+            <span class="play-triangle play-triangle--left" aria-hidden="true"></span>
+            <span class="pager-label">merchandise</span>
+          </a>
+          <a href="#about-1" class="pager-btn pager-btn--next" data-nav="about-1">
+            <span class="pager-label">about us</span>
+            <span class="play-triangle play-triangle--right" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </main>
+    </section>
+
+    <!-- BRAND PLATE LIGHTBOX -->
+    <div id="plate-lightbox" class="plate-lightbox" role="dialog" aria-modal="true" aria-label="Brand plate preview" hidden>
+      <div class="lightbox-frame">
+        <div class="lightbox-bar">
+          <span id="lightbox-title">01 // BRAND PLATE</span>
+          <button type="button" id="lightbox-close" class="action-btn action-btn--light">close [esc]</button>
+        </div>
+        <img id="lightbox-img" src="./assets/gallery/artboard-01.jpg" alt="Brand Guideline Plate" />
+      </div>
+    </div>
+
+    <!-- =========================================================
+         CUSTOM DIFFERENCE SPOTLIGHT CURSOR (Figma Node 126:1046 / 126:1522)
+         ========================================================= -->
+    <div
+      id="cursor-spotlight"
+      class="cursor-spotlight"
+      aria-hidden="true"
+      data-node-id="126:1522"
+    >
+      <img
+        src="./assets/cursor-ellipse.svg"
+        alt=""
+        class="cursor-spotlight-img"
+        width="482.4"
+        height="482.4"
+      />
+    </div>
+
+    <!-- =========================================================
+         FULL-SCREEN NAVIGATION MENU OVERLAY (Figma Node 104:341)
+         ========================================================= -->
+    <div
+      id="nav-menu-overlay"
+      class="nav-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Site navigation"
+      data-node-id="104:341"
+      hidden
+    >
+      <div class="nav-grid-lines-wrap" aria-hidden="true" data-node-id="143:3287">
+        <img
+          src="./assets/menu-grid-lines.svg"
+          alt=""
+          class="nav-grid-lines-img"
+          width="1769.5"
+          height="1221.5"
+        />
+      </div>
+
+      <header class="nav-header">
+        <a
+          href="#home"
+          class="brand-link nav-brand-link"
+          aria-label="Vortex Home"
+          data-nav="home"
+          data-node-id="104:348"
+        >
+          <img
+            src="./assets/brand-mark-white.svg"
+            alt="Vortex"
+            class="brand-mark"
+            width="109"
+            height="39"
+          />
+        </a>
+
+        <button
+          type="button"
+          class="nav-close-btn"
+          aria-label="Close navigation menu"
+          data-menu-close
+          data-node-id="104:355"
+        >
+          <span class="nav-close-bar nav-close-bar--a"></span>
+          <span class="nav-close-bar nav-close-bar--b"></span>
+        </button>
+      </header>
+
+      <nav class="nav-list" aria-label="Primary">
+        <a
+          href="#recordings"
+          class="nav-row nav-row--1"
+          data-nav="recordings"
+          data-node-id="143:3311"
+        >
+          <span class="nav-flow-bar" aria-hidden="true"></span>
+          <span class="nav-row-content">
+            <span class="nav-play-icon" aria-hidden="true"></span>
+            <span class="nav-row-label">recordings</span>
+          </span>
+        </a>
+
+        <a
+          href="#newsletter"
+          class="nav-row nav-row--2"
+          data-nav="newsletter"
+          data-node-id="143:3280"
+        >
+          <span class="nav-flow-bar" aria-hidden="true"></span>
+          <span class="nav-row-content">
+            <span class="nav-play-icon" aria-hidden="true"></span>
+            <span class="nav-row-label">newsletter</span>
+          </span>
+        </a>
+
+        <a
+          href="#artists"
+          class="nav-row nav-row--3"
+          data-nav="artists"
+          data-node-id="143:3276"
+        >
+          <span class="nav-flow-bar" aria-hidden="true"></span>
+          <span class="nav-row-content">
+            <span class="nav-play-icon" aria-hidden="true"></span>
+            <span class="nav-row-label">artists</span>
+          </span>
+        </a>
+
+        <a
+          href="#merchandise"
+          class="nav-row nav-row--4"
+          data-nav="merchandise"
+          data-node-id="143:3273"
+        >
+          <span class="nav-flow-bar" aria-hidden="true"></span>
+          <span class="nav-row-content">
+            <span class="nav-play-icon" aria-hidden="true"></span>
+            <span class="nav-row-label">merchandise</span>
+          </span>
+        </a>
+
+        <a
+          href="#about-1"
+          class="nav-row nav-row--5"
+          data-nav="about-1"
+          data-node-id="143:3270"
+        >
+          <span class="nav-flow-bar" aria-hidden="true"></span>
+          <span class="nav-row-content">
+            <span class="nav-play-icon" aria-hidden="true"></span>
+            <span class="nav-row-label">about us</span>
+          </span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

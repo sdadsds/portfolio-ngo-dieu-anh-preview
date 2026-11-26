@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact // Ngo Dieu Anh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contact">
+
+  <header class="site-nav">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-bars" aria-hidden="true">
+        <span style="width:4px"></span><span style="width:2px"></span><span style="width:5px"></span><span style="width:2px"></span><span style="width:3px"></span>
+      </span>
+      <strong>NGO DIEU ANH</strong>
+    </a>
+    <nav class="nav-bar-links" aria-label="Primary Navigation">
+      <a href="case-studies.html?group=works" class="nav-bar-link" data-nav="works">WORKS</a>
+      <a href="case-studies.html?group=personal" class="nav-bar-link" data-nav="personal">PERSONAL</a>
+      <a href="about.html" class="nav-bar-link" data-nav="about">ABOUT</a>
+      <a href="contact.html" class="nav-bar-link" data-nav="contact">CONTACT</a>
+    </nav>
+    <div class="nav-right-cluster">
+      <button id="menuToggler" class="nav-toggler" aria-expanded="false" aria-controls="menuOverlay">
+        <span class="nav-toggler-track"><span>MENU</span><span>CLOSE</span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="menuOverlay" class="menu-overlay" aria-hidden="true">
+    <div class="menu-meta-row">
+      <div class="menu-meta-col">
+        <span>© NGO DIEU ANH STUDIO</span><span>SHARETT64@GMAIL.COM</span><span>+84 36 670 2029</span>
+      </div>
+      <div class="menu-meta-col right">
+        <span>OPEN FOR COMMISSIONS &amp; ROLES</span>
+        <a href="Portfolio.pdf" target="_blank" rel="noopener noreferrer" style="color:var(--crimson);text-decoration:underline;">DOWNLOAD CV.PDF ↗</a>
+      </div>
+    </div>
+    <div class="menu-preview-wrap"><div class="menu-preview-card"><img id="menuPreviewImg" src="assets/paintings/turtle-tower-oil.jpg" alt="Preview" /></div></div>
+    <nav class="menu-links-strip">
+      <a href="index.html" class="menu-big-link" data-nav="home" data-preview="DieuAnh.png"><span class="roll-layer roll-main">HOME</span><span class="roll-layer roll-clone" aria-hidden="true">HOME</span></a>
+      <a href="case-studies.html?group=works" class="menu-big-link" data-nav="works" data-preview="assets/vortex/vortex-preview.svg"><span class="roll-layer roll-main">WORKS</span><span class="roll-layer roll-clone" aria-hidden="true">WORKS</span></a>
+      <a href="case-studies.html?group=personal" class="menu-big-link" data-nav="personal" data-preview="assets/paintings/07-blue-boy.png"><span class="roll-layer roll-main">PERSONAL</span><span class="roll-layer roll-clone" aria-hidden="true">PERSONAL</span></a>
+      <a href="about.html" class="menu-big-link" data-nav="about" data-preview="DieuAnh.png"><span class="roll-layer roll-main">ABOUT</span><span class="roll-layer roll-clone" aria-hidden="true">ABOUT</span></a>
+      <a href="contact.html" class="menu-big-link" data-nav="contact" data-preview="assets/paintings/turtle-tower-oil.jpg"><span class="roll-layer roll-main">CONTACT</span><span class="roll-layer roll-clone" aria-hidden="true">CONTACT</span></a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="subpage-hero-concrete">
+      <div class="wrap">
+        <h1 class="display-xl hero-crimson-title stagger-head">
+          <span class="stagger-line-left scramble-target">LET'S TALK</span>
+          <span class="stagger-line-mid outline scramble-target">ABOUT YOUR</span>
+          <span class="stagger-line-right scramble-target">PROJECT?</span>
+        </h1>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="wrap contact-split">
+        <!-- Left: Interactive Rotating Wireframe Cube + Direct Info -->
+        <div>
+          <canvas id="cubeCanvas" aria-label="Interactive rotating wireframe geometry"></canvas>
+
+          <div class="dotted-table" style="margin-top:28px;">
+            <div class="dotted-row" style="grid-template-columns:1fr auto;">
+              <div>
+                <span style="color:var(--crimson);display:block;font-size:0.66rem;">EMAIL</span>
+                <a href="mailto:sharett64@gmail.com">SHARETT64@GMAIL.COM</a>
+              </div>
+              <button type="button" data-copy="sharett64@gmail.com" class="pill-tag" style="border-color:var(--line-dark);">COPY</button>
+            </div>
+            <div class="dotted-row" style="grid-template-columns:1fr auto;">
+              <div>
+                <span style="color:var(--crimson);display:block;font-size:0.66rem;">PHONE / WHATSAPP</span>
+                <a href="tel:+84366702029">+84 36 670 2029</a>
+              </div>
+              <button type="button" data-copy="+84 36 670 2029" class="pill-tag" style="border-color:var(--line-dark);">COPY</button>
+            </div>
+            <div class="dotted-row" style="grid-template-columns:1fr auto;">
+              <span>LOCATION</span>
+              <span style="color:var(--ink-muted);">HANOI, VN // REMOTE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Minimal Dotted-Underline Form -->
+        <div>
+          <span class="mono" style="font-size:0.74rem;color:var(--crimson);display:block;margin-bottom:28px;">[START A PIECE // BRIEF FORM]</span>
+
+          <form id="inquiryForm" novalidate>
+            <div class="dotted-field">
+              <label for="fName">01 / YOUR NAME *</label>
+              <input id="fName" type="text" placeholder="Alex Nguyen" required />
+            </div>
+
+            <div class="dotted-field">
+              <label for="fEmail">02 / EMAIL ADDRESS *</label>
+              <input id="fEmail" type="email" placeholder="alex@company.com" required />
+            </div>
+
+            <div class="dotted-field">
+              <label for="serviceSelect">03 / SERVICE PILLAR</label>
+              <select id="serviceSelect">
+                <option value="BRAND IDENTITY &amp; SYSTEMS">Brand Identity &amp; Systems</option>
+                <option value="EDITORIAL &amp; CAMPAIGN DIRECTION">Editorial &amp; Campaign Direction</option>
+                <option value="UX/UI &amp; ARCHITECTURAL WEB">UX/UI &amp; Architectural Web</option>
+                <option value="CUSTOM TYPE &amp; POSTER ART">Custom Type &amp; Poster Art</option>
+                <option value="FINE ARTS &amp; ILLUSTRATION">Fine Arts &amp; Illustration</option>
+                <option value="FULL-TIME / CONTRACT ROLE">Full-Time or Contract Role</option>
+              </select>
+            </div>
+
+            <div class="dotted-field">
+              <label for="fBrief">04 / THE BRIEF &amp; TIMELINE *</label>
+              <textarea id="fBrief" rows="4" placeholder="Deliverables, launch window, and visual direction..." required></textarea>
+            </div>
+
+            <div style="margin-top:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;">
+              <span class="mono" style="font-size:0.68rem;color:var(--ink-muted);">RESPONSE WITHIN 24—48 HOURS</span>
+              <button type="submit" class="circle-dotted-btn" style="width:136px;height:136px;">SEND<br />BRIEF ↗</button>
+            </div>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid-5">
+        <div><p class="mono" style="font-size:0.74rem;line-height:1.5;">HANOI // GMT+7 // REMOTE.</p></div>
+        <div>
+          <div class="footer-col-title">DECK</div>
+          <div class="pill-list">
+            <a href="Portfolio.pdf" target="_blank" rel="noopener noreferrer" class="pill-tag">CV.PDF</a>
+            <a href="case-studies.html" class="pill-tag">WORKS</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">CONTACT</div>
+          <ul class="footer-links-list">
+            <li><a href="mailto:sharett64@gmail.com">SHARETT64@GMAIL.COM</a></li>
+            <li><a href="tel:+84366702029">+84 36 670 2029</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">PAGES</div>
+          <ul class="footer-links-list">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="case-studies.html">CASE STUDIES</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <div><a href="case-studies.html" class="circle-dotted-btn" style="width:128px;height:128px;">VIEW<br />WORKS ↗</a></div>
+      </div>
+      <div class="footer-bottom-meta">
+        <span>HANOI // VN</span>
+        <span>© 2025 NGO DIEU ANH. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
